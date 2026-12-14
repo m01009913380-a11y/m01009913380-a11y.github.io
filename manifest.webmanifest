@@ -1,0 +1,21 @@
+{
+  "id": "/",
+  "name": "متابعة وتقييم — التأمين الصحى ببنى سويف",
+  "short_name": "تقييم الأداء",
+  "description": "تقييم العاملين والوحدات ومؤشرات الأداء والحضور والشكاوى لفرع بني سويف.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#251f21",
+  "categories": ["productivity", "business"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
